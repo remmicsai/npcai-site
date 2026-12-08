@@ -39,3 +39,6 @@ footer a { color: var(--muted); margin-right: 16px; }
 .legal h2 { text-align: left; font-size: 21px; margin: 30px 0 8px; }
 .legal .updated { color: var(--muted); margin-top: 0; }
 figure { margin: 0; }
+.plan form { margin-top: 18px; }
+button.btn { border: 0; font: inherit; font-weight: 700; cursor: pointer; width: 100%; }
+button.btn:hover, a.btn:hover { filter: brightness(1.08); }
