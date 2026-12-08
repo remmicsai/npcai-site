@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setup guide | NPC AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">NPC AI</a><nav><a href="./#pricing">Pricing</a><a href="setup.html">Setup guide</a><a href="https://npc-ai-production-dc71049a.up.railway.app/manage">My subscription</a><a href="./#contact">Contact</a></nav></div></header>
+<main class="wrap legal">
+<h1>Setup guide</h1>
+<p class="updated">Get talking NPCs on your server in about 2 minutes.</p>
+
+<p><a class="btn" href="download/NpcAi.jar" download>Download NpcAi.jar (v1.0.0)</a></p>
+
+<h2>What you need</h2>
+<ul>
+<li>A <b>Paper</b> Minecraft server, version <b>1.21.11 or newer</b> (Java 21+). Purpur and other Paper forks work too.</li>
+<li>A license key. You get it on the page right after checkout. It starts with <code>npc_</code>. No key yet? <a href="./#pricing">Start the free 7-day trial</a>.</li>
+<li>Optional: <b>Geyser</b> and <b>Floodgate</b> if you want Bedrock players to join and talk to NPCs.</li>
+</ul>
+
+<h2>1. Install the plugin</h2>
+<ol>
+<li>Download <a href="download/NpcAi.jar" download>NpcAi.jar</a>.</li>
+<li>Put it in your server's <code>plugins</code> folder.</li>
+<li>Restart the server. (Not <code>/reload</code>: a full restart.)</li>
+</ol>
+
+<h2>2. Add your license key</h2>
+<p>In game as an operator, or in the server console, run:</p>
+<p><code>/npc key npc_your_key_here</code></p>
+<p>The plugin checks the key and answers <b>Connected!</b> with your plan and messages left. Your key is saved, so you only do this once. Run <code>/npc key</code> on its own any time to check your messages left.</p>
+
+<h2>3. Create your first NPC</h2>
+<p>Stand where you want the character and run:</p>
+<p><code>/npc create Bram</code></p>
+<p>Bram, the grumpy blacksmith, appears right in front of you. Right-click him to start talking. The ready-made characters are <b>Bram</b>, <b>Seraphina</b>, <b>Doodle</b> and <b>Blaze</b> (press Tab after <code>/npc create</code> to see them).</p>
+<ul>
+<li><b>Your own character:</b> <code>/npc create Bob pirate</code> uses a personality type. Types include grumpy, sweet, diva, silly, mentor, pirate, grandma and more (press Tab).</li>
+<li><b>Move an NPC:</b> run <code>/npc create</code> with the same name again and it moves to you.</li>
+<li><b>Remove one:</b> look at the NPC and run <code>/npc remove</code>. <b>See them all:</b> <code>/npc list</code>.</li>
+</ul>
+
+<h2>4. Teach NPCs about your server (optional)</h2>
+<ul>
+<li>Write your rules, shops, staff and events in <code>plugins/NpcAi/knowledge.yml</code>, then run <code>/npc reload</code>. NPCs will answer questions about them.</li>
+<li>Add places for directions: stand at a spot and run <code>/npc place add spawn</code>. Players can then ask an NPC "where is spawn?"</li>
+<li>Change a personality: <code>/npc persona Bram a cheerful baker who loves puns</code>.</li>
+</ul>
+
+<h2>Bedrock players (Geyser)</h2>
+<ul>
+<li>Bedrock players tap the NPC to open a chat pop-up, type, and tap <b>Reply</b> to keep talking.</li>
+<li>Bedrock players' names start with a dot (for example <code>.Steve123</code>, Floodgate's default prefix). To let a Bedrock player <b>create</b> NPCs, give them operator from the console: <code>op .Steve123</code>. Everyone can talk to NPCs without being an operator.</li>
+</ul>
+
+<h2>Commands</h2>
+<ul>
+<li><code>/npc create &lt;name&gt; [type]</code>: create an NPC in front of you, or move an existing one to you</li>
+<li><code>/npc remove</code> (while looking at the NPC), <code>/npc list</code></li>
+<li><code>/npc persona &lt;name&gt; &lt;text&gt;</code>, <code>/npc secret &lt;name&gt; &lt;text&gt;</code></li>
+<li><code>/npc place add|remove|list</code>, <code>/npc info</code>, <code>/npc reload</code></li>
+<li><code>/npc key &lt;key&gt;</code>: set or check your license key</li>
+<li><code>/npc reset</code>: any player can make NPCs forget their conversation with them</li>
+</ul>
+<p>Operators have permission <code>npcai.admin</code> by default. Give it to staff with your permissions plugin if they aren't operators.</p>
+
+<h2>Something not working?</h2>
+<ul>
+<li><b>"That license key wasn't recognized":</b> copy the whole key again from your checkout page or email.</li>
+<li><b>The NPC says it's distracted or resting:</b> you may be out of messages this month. Run <code>/npc key</code> to check, or buy a top-up on <a href="https://npc-ai-production-dc71049a.up.railway.app/manage">your account page</a>.</li>
+<li>Still stuck? Email <a href="mailto:remsaieed@gmail.com">remsaieed@gmail.com</a> and we'll help.</li>
+</ul>
+</main>
+<footer><div class="wrap"><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="refunds.html">Refunds &amp; Cancellation</a><a href="mailto:remsaieed@gmail.com">Contact</a><p>© 2026 Gardenia. NPC AI is a product of Gardenia. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p></div></footer>
+</body>
+</html>
