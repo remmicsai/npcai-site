@@ -16,7 +16,8 @@
 
 <h2>What you need</h2>
 <ul>
-<li>A <b>Paper</b> Minecraft server, version <b>1.21.11 or newer</b> (Java 21+). Purpur and other Paper forks work too.</li>
+<li>A <b>Paper</b> Minecraft server, version <b>1.21.11 or newer</b>, including 26.x (tested on 26.3 and 26.4). Purpur and other Paper forks work too. Most Minecraft hosts let you pick Paper in their control panel.</li>
+<li>To be an <b>operator</b> on your server. Not one yet? Type <code>op YourName</code> in the server console.</li>
 <li>A license key. You get it on the page right after checkout. It starts with <code>npc_</code>. No key yet? <a href="./#pricing">Start the free 7-day trial</a>.</li>
 <li>Optional: <b>Geyser</b> and <b>Floodgate</b> if you want Bedrock players to join and talk to NPCs.</li>
 </ul>
@@ -69,6 +70,9 @@
 
 <h2>Something not working?</h2>
 <ul>
+<li><b>"Unknown command" or "You don't have permission":</b> you're not an operator yet. Type <code>op YourName</code> in the server console, or run the command in the console itself.</li>
+<li><b>"You are not white-listed on this server":</b> new servers often have the whitelist on. Type <code>whitelist add YourName</code> in the server console. This is a server setting, not NPC AI.</li>
+<li><b>"Outdated server" or "Outdated client":</b> your game version must match the server's. Pick the server's version in the Minecraft Launcher (Installations, then New installation).</li>
 <li><b>"That license key wasn't recognized":</b> copy the whole key again from the page you saw after checkout (or the key file you downloaded).</li>
 <li><b>Lost your key?</b> Once set, it is saved in <code>plugins/NpcAi/config.yml</code> on your server (the <code>license-key</code> line). Otherwise email us from the address you subscribed with and we'll send it.</li>
 <li><b>The NPC says it's distracted or resting:</b> you may be out of messages this month. Run <code>/npc key</code> to check, or buy a top-up on <a href="https://npc-ai-production-dc71049a.up.railway.app/manage">your account page</a>.</li>
